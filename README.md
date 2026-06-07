@@ -10,7 +10,9 @@ Python >= 3.7
 - scipy == 1.7.0
 - scikit-learn == 1.0.2
 
-Install: `pip install -r requirements.txt`
+Install: `pip install numpy==1.21.0
+                      scipy==1.7.0
+                      scikit-learn==1.0.2`
 
 ### Files
 - GBFAD.py: Main code
